@@ -1,0 +1,107 @@
+.oculto {
+    display: none;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+
+.cabeca {
+    color: rgb(246, 246, 247);
+    border-bottom: 50px;
+    border-color: black;
+    background-color: #15043f;
+    height: 120px;
+    text-align: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.rodape {
+    color: aliceblue;
+    background-color: #180c36;
+    top: 39px;
+    text-align: center;
+    height: 70px;
+}
+
+
+.div1 {
+    position: relative;
+    padding: 10px 20px;
+    transition: all 0.4s;
+    color: aliceblue;
+    background-color: #484d4c;
+    text-align: center;
+    border-radius: 12pt;
+    border-color: #15043f;
+    border-style: solid;
+
+}
+
+.div1:hover {
+    color: #e7e1e1;
+    background: rgb(0, 0, 0);
+    border-radius: 12px;
+}
+
+.div0 {
+    color: rgb(4, 252, 116);
+    text-align: left;
+}
+
+.Negrito {
+    font-size: 22px;
+    text-align: left;
+}
+
+#texto {
+    font-size: 15px;
+    text-align: center;
+    margin-left: 0;
+    width: 60%;
+}
+
+.inicio {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.foto {
+    height: 350px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.texto2 {
+    flex: 50;
+}
+
+#texto0 {
+    font-size: 27px;
+    text-align: center;
+    margin-left: 0;
+    width: 60%;
+}
+
+#imel {
+
+    text-align: center;
+    font-size: 12px;
+    color: #f4f4f5;
+}
+
+#texto {
+    font-size: 17px;
+    text-align: center;
+    margin-left: 0;
+    width: 60%;
+}
